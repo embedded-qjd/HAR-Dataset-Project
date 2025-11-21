@@ -72,26 +72,3 @@ The files are named according to the following convention:
 ## Data Format and Preprocessing
 
 All data files are in the `.npy` format, readable by NumPy in Python. The raw radar data has been pre-processed into a 4D tensor with the shape `(channels, frames, range_bins, doppler_bins)`.
-
-## How to Cite
-
-Our paper introducing this dataset and the CMR-Net framework is currently under review. If you use this dataset in your research, we kindly ask that you cite our paper once it is published.
-
-In the meantime, you can cite this dataset repository directly. We also provide a placeholder BibTeX entry for the upcoming paper.
-
-**To cite the dataset repository:**
-> Jundong Qi, Weize Sun, & Lei Huang. (2025). *HAR-mmWave-Dataset: A Millimeter-Wave Radar Dataset for Human Activity Recognition*. GitHub Repository. https://github.com/embedded-qjd/HAR-Dataset-Project
-
-**Placeholder BibTeX for the paper:**
-```bibtex
-@article{qi2025cmrnet,
-  title={CMR-Net: A Cross-Modality Reconstruction Network for High-Accuracy 1-Bit SAR Target Classification},
-  author={Qi, Jundong and Sun, Weize and Huang, Lei},
-  journal={*Submitted for publication*},
-  year={2025}
-}
-```
-
-## Contact
-
-For any questions regarding this dataset, please contact Jundong Qi.
