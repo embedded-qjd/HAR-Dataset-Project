@@ -6,7 +6,7 @@ A key feature of this dataset is the provision of raw radar data at two distinct
 * **High-Precision (16-bit):** Serves as the ground truth or upper bound for performance evaluation.
 * **Extremely Low-Precision (1-bit):** Ideal for research into low-power radar systems, data compression, robust feature extraction, and cross-modality learning.
 
-This dataset was created as part of the research for the paper *"CMR-Net: A Cross-Modality Reconstruction Network for High-Accuracy 1-Bit SAR Target Classification"*.
+This dataset was created as part of the research for the paper *"CF-Net: A Cross-Feature Reconstruction Network for High-Accuracy 1-Bit SAR Target Classification"*.
 
 ## Dataset Specifications
 
@@ -71,4 +71,9 @@ The files are named according to the following convention:
 
 ## Data Format and Preprocessing
 
-All data files are in the `.npy` format, readable by NumPy in Python. The raw radar data has been pre-processed into a 4D tensor with the shape `(channels, frames, range_bins, doppler_bins)`.
+All data files are in the `.npy` format, readable by NumPy in Python. The raw radar data has been pre-processed into a 4D tensor with the shape (4, 128, 32, 32), corresponding to (channels, frames, range, doppler).
+
+
+## License
+
+This dataset is released under the **MIT License**.
